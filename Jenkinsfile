@@ -55,6 +55,7 @@ EOF
             }
         }
 
+        
         stage('Health Check') {
             steps {
                 echo 'Checking deployed application...'
@@ -69,6 +70,7 @@ EOF
                 '''
             }
         }
+
     }
 
     post {
