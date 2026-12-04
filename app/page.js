@@ -82,8 +82,7 @@ export default function Home() {
           className="mt-20 flex flex-col justify-between gap-3 border-t border-[#DDE3DA] py-7 text-sm text-[#829186] md:flex-row"
         >
           <p>© 2026 Academia Learning Portal</p>
-          <p>Student: Evelyn </p>
-          <p>Updated automatically using Jenkins CI/CD</p>
+          <p>Student: Course Catalog </p>
         </footer>
       </div>
     </main>
